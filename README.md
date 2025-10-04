@@ -1,11 +1,16 @@
 # Sprinters — Frontend Test
 
-Простий React-проєкт без Vite/TS. Верстання з **styled-components**, акуратний адаптив під десктоп/планшет/мобайл.
+Простий React-проєкт. Верстання з **styled-components**, акуратний адаптив під десктоп/планшет/мобайл.
 
 ---
 
 ## 🔗 Макет
 Figma: https://www.figma.com/design/GUQ0uLMgM8i8MPYRS8PR65/Frontend-test?node-id=47-116
+
+## 🔗 Live Demo
+[Live Demo →](https://sprinters-testwork.onrender.com/)
+
+
 
 ## 🛠️ Стек
 - React (Create React App)
@@ -77,11 +82,9 @@ Roboto, Rubik, Lato
 - `lg: 992px` — перелаштування колонок у стеки
 - `sm: 480px` — стислі паддінги/шрифти/іконки
 
-Патерн: flex-лейаути з `flex-wrap`; grid застосовано лише там, де треба рівномірно розкладати елементи.
-
 ## 🧩 Зображення та іконки
 - Патерни фону: `src/images/left_pattern.svg`, `right_pattern.svg`
-- Соц. іконки футера — у `public/icons/` (замінити своїми файлами)
+- Соц. іконки футера — у `/images/footer_socials/`
 - Галерея/аватари — плейсхолдери; підставити реальні `src`
 
 ## 🧪 Дані
@@ -101,6 +104,3 @@ Roboto, Rubik, Lato
 Будь-який статичний хостинг (Netlify/Vercel/GH Pages). Для Netlify:
 - Build command: `npm run build`
 - Publish directory: `build`
-
-—  
-_Автоматично згенеровано: 2025-10-04 14:59 UTC_
