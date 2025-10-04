@@ -1,70 +1,106 @@
-# Getting Started with Create React App
+# Sprinters — Frontend Test
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Простий React-проєкт без Vite/TS. Верстання з **styled-components**, акуратний адаптив під десктоп/планшет/мобайл.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🔗 Макет
+Figma: https://www.figma.com/design/GUQ0uLMgM8i8MPYRS8PR65/Frontend-test?node-id=47-116
 
-### `npm start`
+## 🛠️ Стек
+- React (Create React App)
+- styled-components
+- Кастомні UI: `Text`, `Button`, `Avatar`, `TeamMemberCard`
+- Зображення/SVG: `src/images/` + `public/icons/`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🚀 Запуск
+```bash
+npm install
+npm start      # http://localhost:3000
+npm run build  # продакшен збірка у /build
+```
+> Рекомендована версія Node: 18+
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 📁 Структура
+```
+src/
+  components/
+    Header/               # бургер-меню на мобілці
+    CarrierHeaderSection.jsx
+    CarrierAboutSection.jsx
+    TestimonialsSection.jsx
+    Footer.jsx
+  shared/
+    ui/
+      Text.jsx
+      Button.jsx
+      Avatar.jsx
+      TeamMemberCard.jsx
+  images/                 # лого/прапори/іконки/патерни
+public/
+  icons/                  # соц. іконки для футера
+  index.html              # підключення шрифтів
+```
 
-### `npm test`
+## ✨ Реалізовані блоки (скріншоти)
+> Скріншоти лежать у папці `./screenshots/`. Вони ілюстративні (деякі з плейсхолдерами).
+>
+> **Carrier Header**
+>
+> ![Carrier header](screenshots/carrier-header.png)
+>
+> **Опис + Країни + Календар**
+>
+> ![About & calendar](screenshots/about-and-calendar.png)
+>
+> **Картка члена команди**
+>
+> ![Team card](screenshots/team-card.png)
+>
+> **Відгуки**
+>
+> ![Testimonials](screenshots/testimonials.png)
+>
+> **Футер**
+>
+> ![Footer](screenshots/footer.png)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🅰️ Шрифти
+Підключені у `public/index.html` (Google Fonts):
+```
+Roboto, Rubik, Lato
+```
+Використання через компонент `Text` (пропси: `family`, `size`, `weight`, `color`, ...).
 
-### `npm run build`
+## 📱 Адаптив
+Брейкпоінти:
+- `lg: 992px` — перелаштування колонок у стеки
+- `sm: 480px` — стислі паддінги/шрифти/іконки
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Патерн: flex-лейаути з `flex-wrap`; grid застосовано лише там, де треба рівномірно розкладати елементи.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🧩 Зображення та іконки
+- Патерни фону: `src/images/left_pattern.svg`, `right_pattern.svg`
+- Соц. іконки футера — у `public/icons/` (замінити своїми файлами)
+- Галерея/аватари — плейсхолдери; підставити реальні `src`
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🧪 Дані
+Без бекенду; статичні дані/плейсхолдери. За потреби можна додати `public/data.json` і фетчити (лоадер/ерор-стани легко додати).
 
-### `npm run eject`
+## 🔒 A11y
+- Семантичні теги (`header`, `nav`, `main`, `footer`)
+- `aria-label/aria-expanded/aria-controls` в бургері
+- Видимі focus-styles, клавіатурна навігація
+- Контраст наближений до макету
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## ⚠️ Спрощення
+- Календар — верстка-заглушка без логіки
+- Деякі ілюстрації — плейсхолдери
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🌐 Деплой (опціонально)
+Будь-який статичний хостинг (Netlify/Vercel/GH Pages). Для Netlify:
+- Build command: `npm run build`
+- Publish directory: `build`
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+—  
+_Автоматично згенеровано: 2025-10-04 14:59 UTC_

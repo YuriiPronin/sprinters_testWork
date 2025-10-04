@@ -1,25 +1,36 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react';
+import { createGlobalStyle } from 'styled-components';
 
-function App() {
+import Header from './components/Header';
+import CarrierIntro from './components/CarrierIntro/CarrierIntro'
+import CarrierAbout from './components/CarrierAbout/CarrierAbout'
+import Drivers from './components/Drivers/Drivers'
+import Services from './components/Services/Services'
+import TestimonialsSection from './components/TestimonialsSection/TestimonialsSection'
+import Footer from './components/Footer/Footer'
+
+const GlobalStyle = createGlobalStyle`
+  *,*::before,*::after { box-sizing: border-box; }
+  html, body, #root { height: 100%; }
+  body {
+    margin: 0;
+    font-family: 'Roboto', 'Rubik', 'Lato', system-ui, -apple-system, sans-serif;
+    background: #FFF;
+    color: #E6E8EC;
+  }
+`;
+
+export default function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <GlobalStyle />
+      <Header />
+      <CarrierIntro />
+      <CarrierAbout />
+      <Drivers />
+      <Services />
+      <TestimonialsSection />
+      <Footer />
+    </>
   );
 }
-
-export default App;
